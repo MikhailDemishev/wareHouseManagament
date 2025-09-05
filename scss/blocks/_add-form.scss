@@ -1,0 +1,28 @@
+.addCard {
+  background-color: $color-linen;
+  padding: 20px;
+  border-radius: 20px;
+  position: relative;
+
+  &__name {
+    font-size: 24px;
+    line-height: 28px;
+    margin: 0 0 30px;
+  }
+
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+    &__btn {
+      background-color: $color-mango-tango;
+    }
+  }
+
+  &__title {
+    margin: 0 0 20px;
+    text-align: center;
+  }
+}

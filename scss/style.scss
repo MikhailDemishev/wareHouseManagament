@@ -1,0 +1,22 @@
+/* Global */
+/* ------------------------------------ */
+@import "global/_normalize.scss";
+@import "global/_variables";
+@import "global/_mixins";
+@import "global/_fonts";
+@import "global/_reboot";
+@import "global/_container";
+@import "global/_visually-hidden";
+
+
+/* Blocks */
+/* ------------------------------------ */
+@import "blocks/_btn";
+@import "blocks/_welcome-card";
+@import "blocks/_warehouse";
+@import "blocks/_add-form";
+@import "blocks/_custom-input";
+@import "blocks/_stock-table";
+@import "blocks/_confirm-delete";
+@import "blocks/_search-bar";
+@import "blocks/_pagination";

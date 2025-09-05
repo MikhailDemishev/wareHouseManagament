@@ -1,0 +1,40 @@
+.stock-table {
+    background-color: $color-linen;
+    text-align: center;
+    border-collapse: collapse;
+    box-shadow: 0px 0px 5px #999;
+
+    &__cell {
+        border-bottom: 1px solid #ddd;
+
+        &--head {
+            background-color: $color-fuel-yellow;
+            border-bottom: 2px solid $color-deep-teal;
+        }
+    }
+
+    &__cell-wrapper {
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    &__filterBtn {
+        cursor: pointer;
+        border: none;
+        background-color: transparent;
+        color: $color-white;
+    }
+
+    &__btn {
+        &--edit {
+            background-color: #A8D5BA;
+        }
+
+        &--del {
+            background-color: #8b938d;
+        }
+    }
+}

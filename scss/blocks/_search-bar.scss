@@ -1,0 +1,17 @@
+.search-form {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+
+  & .custom-input__field {
+    background-color: $color-white;
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  &__btn {
+    border: none;
+    cursor: pointer;
+    padding: 0;
+  }
+}
